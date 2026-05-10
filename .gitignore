@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Secrets
+.env
+
+# Local data / generated artifacts
+artifacts/
+analysis_outputs/
+evaluation/analysis_outputs/
+
+# Course documents should stay local, not public
+course_docs/*.pdf
+course_docs/*.ppt
+course_docs/*.pptx
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local notebooks/checkpoints
+.ipynb_checkpoints/
