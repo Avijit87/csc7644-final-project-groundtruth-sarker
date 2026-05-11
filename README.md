@@ -253,4 +253,4 @@ This project was built for coursework and uses/adapts ideas from official docume
 
 The project idea, evaluation design, and scoped system requirements were developed from the CSC 7644 final project process and the author’s approved midterm proposal. The CSC 7644 course materials themselves are the underlying corpus for the RAG pipeline and are used only for this academic project.
 
-If any code is directly adapted from a tutorial, GitHub repository, or documentation example, cite that source clearly in the relevant file comments and in this README.
+Any code is directly adapted from a tutorial, GitHub repository, or documentation example, is cited clearly in the relevant file comments and in this README.
